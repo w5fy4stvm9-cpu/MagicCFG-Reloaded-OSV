@@ -1,3 +1,6 @@
+> **Credit:** This is a copy of the [j4nf4b3l](https://github.com/j4nf4b3l) project's [MagicCFG-Reloaded-OSV](https://github.com/j4nf4b3l/MagicCFG-Reloaded-OSV). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license (LICENSE) is kept unchanged.
+
+
 <!--
 *** Thanks for checking out the Best-README-Template. If you have a suggestion
 *** that would make this better, please fork the repo and create a pull request
